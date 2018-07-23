@@ -38,5 +38,15 @@ Git可以使用四种主要的协议来传输数据：本地传输协议、SSH�
 
 `$ git clone /home/rliu/testgit/.git` #在本地文件系统中克隆仓库时，只需要将远程仓库的路径作为URL使用
 
-* 
+* SSH协议
+`$ git clone ssh://user@server/project.git` 或 `$ git clone user@server:project.git` #不指明某个协议时，Git默认使用SSH协议
+
+* Git协议
+`$ git@github.com:AruiLR/ApkCrawler.git`
+
+* HTTP/S协议
+`$ https://github.com/AruiLR/ApkCrawler.git`
+
+
+
 
