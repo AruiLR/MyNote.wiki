@@ -8,7 +8,7 @@ Wheel是Python的一种打包格式(.whl)，目的是支持不需要编译的安
 
 以上是在打包过程中需要用到的工具，可通过pip快速安装
 ## 目录结构
-
+![目录结构](https://github.com/AruiLR/MyNote/blob/master/%E7%9B%AE%E5%BD%95%E7%BB%93%E6%9E%84.png)
 
 
    
