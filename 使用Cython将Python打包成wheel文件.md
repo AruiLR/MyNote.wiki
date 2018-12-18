@@ -11,7 +11,7 @@ Wheel是Python的一种打包格式(.whl)，目的是支持不需要编译的安
 ## 目录结构
 ![目录结构](https://github.com/AruiLR/MyNote/blob/master/%E7%9B%AE%E5%BD%95%E7%BB%93%E6%9E%84.png)
 
-将需要打包的Python工程按照上述目录结构组织，其中root为打包后的Module，__init__.py是实现import所必须的。接下来编写setup.py进行打包即可。
+将需要打包的Python工程按照上述目录结构组织，其中root为打包后的Module，\_\_init\_\_.py是实现import所必须的。接下来编写setup.py进行打包即可。
 ## setup.py
 ### Linux
 ```
