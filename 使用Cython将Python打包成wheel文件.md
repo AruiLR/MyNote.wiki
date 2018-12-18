@@ -5,29 +5,10 @@ Wheel是Python的一种打包格式(.whl)，目的是支持不需要编译的安
 1. distutils 
 2. setuptools
 3. Cython
+
 以上是在打包过程中需要用到的工具，可通过pip快速安装
 ## 目录结构
 
-——root(module name)
 
-  ——pkg1
-
-    ——1.py
-
-    ——2.py
-
-    ——__init__.py
-
-  ——pkg2
-
-    ——1.py
-
-    ——2.py
-
-    ——__init__.py
-
-    ——pkg2-1
-
-      ——
 
    
